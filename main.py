@@ -1,3 +1,5 @@
+UP = (0, 1)
+
 class Snake:
     def __init__(self, body, direction):
         self.body = body
@@ -19,6 +21,11 @@ class Game:
     def __init__(self, height, width):
         self.height = height
         self.width = width
+    # We could also pass the snake's initial
+    # body and direction into the constructor
+    # for `Game` to make it easier to
+    # configure. For now let's hardcode them.
+        self.snake = Snake([(0, 0), (0, 1), (2 , 0), (3, 0)], UP)
 
     def board_matrix(self):
         pass # to return a matrix
