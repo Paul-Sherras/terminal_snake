@@ -56,8 +56,6 @@ class Game:
             print("|" + display + "|")
         print(top_border)
         
-        print("Height: " + str(self.height))
-        print("Width: " + str(self.width))
 
 game = Game(10,20)
 matrix = game.board_matrix()
