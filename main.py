@@ -37,18 +37,31 @@ class Game:
             row_list.append(row)
         return row_list
 
-
-            
-
-
-
-
     def render(self):
+        matrix = self.board_matrix()
+
+        top_border = "+" + self.width * "-" + "+"
+        print(top_border)
+        for row in reversed(matrix):
+            display_cells = []
+
+            for cell in row:
+                if cell == None: 
+                    display_cells.append(" ")
+
+                else:
+                    display_cells.append(cell)
+
+            display = "".join(display_cells)            
+            print("|" + display + "|")
+        print(top_border)
+        
         print("Height: " + str(self.height))
         print("Width: " + str(self.width))
 
 game = Game(10,20)
 matrix = game.board_matrix()
+#snake = game.snake()
 print(matrix)
 game.render()
 
