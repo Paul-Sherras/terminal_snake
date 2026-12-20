@@ -28,13 +28,28 @@ class Game:
         self.snake = Snake([(0, 0), (0, 1), (2 , 0), (3, 0)], UP)
 
     def board_matrix(self):
-        pass # to return a matrix
+        row_list = []
+
+        for y in range(self.height):
+            row = []
+            for x in range(self.width):
+                row.append(None)
+            row_list.append(row)
+        return row_list
+
+
+            
+
+
+
 
     def render(self):
         print("Height: " + str(self.height))
         print("Width: " + str(self.width))
 
 game = Game(10,20)
+matrix = game.board_matrix()
+print(matrix)
 game.render()
 
 # =>
